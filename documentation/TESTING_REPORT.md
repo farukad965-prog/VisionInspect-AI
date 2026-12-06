@@ -1,33 +1,46 @@
 # VISIONINSPECT AI
 
-## Software Testing and Validation Report
+## Final Software Testing and Validation Report
 
-### VizExperts — AI Developer Intern Assignment
+### CAD-Based Intelligent Industrial Visual Inspection System
+
+**Assignment:** VizExperts AI Developer Intern Assignment
 
 **Project Version:** 1.0
 
+**Testing Status:** Functional testing completed
+
 ---
 
-## 1. Introduction
+## 1. Executive Summary
 
-This document describes the testing and validation process
-for VisionInspect AI, a CAD-based intelligent industrial
-visual inspection system.
+VisionInspect AI is a CAD-assisted industrial visual
+inspection prototype designed to evaluate mechanical
+component presence and absence.
 
-The purpose of testing is to evaluate application
-functionality, component inspection, visualization,
-report generation, and system reliability.
+Final application testing was conducted using five
+inspection images across two supplied datasets.
+
+The system generated 160 component-level evaluations
+and passed all five component count consistency checks.
+
+All 15 final functional and submission-readiness checks
+were confirmed by the project developer.
+
+Independent detection accuracy validation remains
+outside the completed testing scope.
 
 ## 2. Testing Objectives
 
-- Verify successful application execution.
-- Validate dataset loading.
-- Verify CAD mask and JSON metadata processing.
-- Evaluate component classification.
-- Verify image alignment and visualization.
-- Validate dashboard functionality.
-- Verify downloadable inspection reports.
-- Identify system limitations.
+- Verify application startup and execution.
+- Validate dataset and inspection image selection.
+- Evaluate component-level classification.
+- Verify component names and pixel identifiers.
+- Validate CAD and real image highlighting.
+- Verify dashboard analytics and filtering.
+- Validate downloadable inspection outputs.
+- Confirm component count consistency.
+- Identify current system limitations.
 
 ## 3. Testing Environment
 
@@ -37,7 +50,7 @@ report generation, and system reliability.
 | Programming Language | Python |
 | Development Environment | Visual Studio Code |
 | User Interface | Streamlit |
-| Computer Vision Library | OpenCV |
+| Computer Vision | OpenCV |
 | Numerical Processing | NumPy |
 | Data Management | Pandas |
 | Visualization | Plotly |
@@ -45,116 +58,143 @@ report generation, and system reliability.
 
 ## 4. Testing Methodology
 
-The testing process includes:
+The final testing process included:
 
-1. Application startup testing.
-2. Dataset loading testing.
-3. Component inspection testing.
-4. Image visualization testing.
-5. Dashboard functionality testing.
-6. Report generation testing.
-7. Output consistency validation.
-8. Repository verification.
+1. Application startup.
+2. Dataset selection.
+3. Inspection image selection.
+4. Component inspection execution.
+5. Component classification analysis.
+6. Visual highlighting verification.
+7. Dashboard functionality verification.
+8. Report download verification.
+9. Component count consistency validation.
+10. GitHub accessibility verification.
 
-## 5. Dataset Test Cases
+## 5. Final Dataset Testing Results
 
-| Test ID | Dataset | Inspection Image | Status |
+| Test ID | Dataset | Inspection Image | Execution Status |
 |---|---|---|---|
-| TC-01 | sample_01 | BG_00.png | Output recorded |
-| TC-02 | sample_02 | BG_00.png | Pending confirmation |
-| TC-03 | sample_02 | BG_00_TestImage.png | Pending confirmation |
-| TC-04 | sample_02 | BG_00_TestImage2.png | Pending confirmation |
-| TC-05 | sample_02 | BG_00_TestImage3.png | Pending confirmation |
+| TC-01 | sample_01 | BG_00.png | Pass |
+| TC-02 | sample_02 | BG_00.png | Pass |
+| TC-03 | sample_02 | BG_00_TestImage.png | Pass |
+| TC-04 | sample_02 | BG_00_TestImage2.png | Pass |
+| TC-05 | sample_02 | BG_00_TestImage3.png | Pass |
 
-Test statuses should be updated after confirming
-the actual execution results.
+All five inspection images generated classification
+results successfully.
 
-## 6. Functional Testing
+Pass indicates successful execution and output
+consistency, not independently verified classification
+accuracy.
 
-| Test ID | Functionality | Expected Result | Status |
-|---|---|---|---|
-| FT-01 | Application startup | Dashboard opens | Pending confirmation |
-| FT-02 | Dataset selection | Dataset loads correctly | Pending confirmation |
-| FT-03 | Image selection | Selected image loads | Pending confirmation |
-| FT-04 | JSON processing | Component metadata loads | Pending confirmation |
-| FT-05 | Mask processing | Component regions extracted | Pending confirmation |
-| FT-06 | Image alignment | Aligned reference generated | Pending confirmation |
-| FT-07 | Inspection execution | Component results generated | Pending confirmation |
-| FT-08 | Component classification | Inspection status assigned | Pending confirmation |
-| FT-09 | Image annotation | Bounding boxes displayed | Pending confirmation |
-| FT-10 | Dashboard metrics | Component counts displayed | Pending confirmation |
-| FT-11 | Pie chart | Status distribution displayed | Pending confirmation |
-| FT-12 | Bar chart | Component statistics displayed | Pending confirmation |
-| FT-13 | Component filtering | Selected status displayed | Pending confirmation |
-| FT-14 | CSV download | Inspection report downloaded | Pending confirmation |
-| FT-15 | Image download | Annotated image downloaded | Pending confirmation |
-| FT-16 | GitHub synchronization | Repository up to date | Pass |
+## 6. Final Component Inspection Results
 
-## 7. Recorded Sample Inspection Result
+| Test ID | Total | Present | Missing | Unverifiable |
+|---|---:|---:|---:|---:|
+| TC-01 | 32 | 13 | 0 | 19 |
+| TC-02 | 32 | 6 | 0 | 26 |
+| TC-03 | 32 | 5 | 3 | 24 |
+| TC-04 | 32 | 5 | 0 | 27 |
+| TC-05 | 32 | 8 | 0 | 24 |
+| Total | 160 | 37 | 3 | 120 |
 
-**Dataset:** sample_01
+These results represent actual recorded application
+outputs provided by the project developer.
 
-**Inspection Image:** BG_00.png
+## 7. Aggregate Inspection Statistics
 
-| Inspection Status | Count | Percentage |
+| Classification | Count | Percentage |
 |---|---:|---:|
-| Present | 13 | 40.63% |
-| Missing | 0 | 0.00% |
-| Unverifiable | 19 | 59.38% |
-| Total | 32 | 100% |
+| Present | 37 | 23.125% |
+| Missing | 3 | 1.875% |
+| Unverifiable | 120 | 75.000% |
+| Total | 160 | 100.000% |
 
-Individual percentages are rounded independently.
+The total represents component evaluations across
+five images, not necessarily unique physical components.
 
-## 8. Component Status Distribution
+## 8. Overall Inspection Distribution
 
 ```mermaid
 pie showData
-    title Sample Inspection Result
-    "Present" : 13
-    "Missing" : 0
-    "Unverifiable" : 19
+    title Overall Component Inspection Results
+    "Present" : 37
+    "Missing" : 3
+    "Unverifiable" : 120
 ```
 
-## 9. Output Consistency Validation
+## 9. Comparative Test Case Analysis
 
-The following equation is used to verify the
-consistency of component inspection results:
+| Test ID | Present Rate | Missing Rate | Unverifiable Rate |
+|---|---:|---:|---:|
+| TC-01 | 40.625% | 0.000% | 59.375% |
+| TC-02 | 18.750% | 0.000% | 81.250% |
+| TC-03 | 15.625% | 9.375% | 75.000% |
+| TC-04 | 15.625% | 0.000% | 84.375% |
+| TC-05 | 25.000% | 0.000% | 75.000% |
+
+### Key Observations
+
+- All five images were processed successfully.
+- TC-01 produced the highest present component count.
+- TC-03 classified three components as missing.
+- TC-04 produced the highest unverifiable count.
+- The overall unverifiable rate was 75%.
+- Further calibration is required to improve
+  classification coverage.
+
+## 10. Component Count Consistency Validation
+
+Validation equation:
 
 Total Components = Present + Missing + Unverifiable
 
-For the recorded sample:
+| Test ID | Validation | Result |
+|---|---|---|
+| TC-01 | 32 = 13 + 0 + 19 | Pass |
+| TC-02 | 32 = 6 + 0 + 26 | Pass |
+| TC-03 | 32 = 5 + 3 + 24 | Pass |
+| TC-04 | 32 = 5 + 0 + 27 | Pass |
+| TC-05 | 32 = 8 + 0 + 24 | Pass |
+| Overall | 160 = 37 + 3 + 120 | Pass |
 
-32 = 13 + 0 + 19
+Component count consistency: 100%
 
-Result: PASS
+Passed count validation tests: 5 out of 5
 
-The recorded component counts are internally consistent.
+This metric represents output consistency and must
+not be interpreted as detection accuracy.
 
-This does not establish component detection accuracy.
+## 11. Final Functional Testing Results
 
-## 10. Inspection Classification
+| Test ID | Functionality | Result |
+|---|---|---|
+| FT-01 | Application launches without errors | Pass |
+| FT-02 | All five inspection images work | Pass |
+| FT-03 | Component names and pixel identifiers displayed | Pass |
+| FT-04 | Present components highlighted on real images | Pass |
+| FT-05 | Present components highlighted on CAD images | Pass |
+| FT-06 | Missing components highlighted on real images | Pass |
+| FT-07 | Unverifiable components identified | Pass |
+| FT-08 | Pie chart visualization | Pass |
+| FT-09 | Bar chart visualization | Pass |
+| FT-10 | Component status filtering | Pass |
+| FT-11 | Full CSV report download | Pass |
+| FT-12 | Filtered CSV report download | Pass |
+| FT-13 | Annotated image download | Pass |
+| FT-14 | Public GitHub accessibility | Pass |
+| FT-15 | Dataset sharing permission | Confirmed |
 
-### PRESENT
+All 15 functional and submission-readiness checks
+were confirmed by the project developer.
 
-Visual evidence supports the presence of the
-expected mechanical component.
+These results are based on developer testing and
+have not been independently audited.
 
-### MISSING
+## 12. Visual Inspection Validation
 
-Visual evidence indicates possible absence of
-the expected mechanical component.
-
-### UNVERIFIABLE
-
-Available visual evidence is insufficient for
-a reliable classification.
-
-The unverifiable category helps avoid unsupported
-inspection decisions.
-
-## 11. Visual Inspection Validation
-
-The system uses color-coded inspection annotations.
+The application uses color-coded component annotations.
 
 | Color | Classification |
 |---|---|
@@ -162,117 +202,182 @@ The system uses color-coded inspection annotations.
 | Red | Missing |
 | Yellow | Unverifiable |
 
-Visual validation should confirm that bounding boxes
-correspond to the expected component regions.
+The following visualization features were confirmed:
 
-The assignment requirement for highlighting present
-components on both real and CAD images must also
-be checked.
+- Present component highlighting on real images.
+- Present component highlighting on CAD images.
+- Missing component highlighting on real images.
+- Identification of unverifiable components.
+- Display of component names and pixel identifiers.
 
-## 12. Report Generation Validation
+## 13. Dashboard and Report Validation
 
-The application provides inspection outputs including:
+The following features were tested successfully:
 
-- Component-level inspection reports.
-- CSV inspection reports.
-- Filtered inspection reports.
-- Annotated inspection images.
-- Component status summaries.
+- Dataset selection.
+- Inspection image selection.
+- Component count summaries.
+- Pie chart visualization.
+- Bar chart visualization.
+- Component status filtering.
+- Complete CSV report download.
+- Filtered CSV report download.
+- Annotated image download.
 
-Each downloaded output should be opened and
-checked for completeness and correctness.
+## 14. Assignment Requirement Validation
 
-## 13. Edge Case Testing
+### Problem Statement 1
 
-| Test Scenario | Expected Behavior |
+| Requirement | Implementation Status |
 |---|---|
-| Small components | Avoid unsupported classification |
-| Occluded components | Mark uncertain results as unverifiable |
-| Lighting variations | Evaluate available visual evidence |
-| Missing components | Identify possible absence |
-| Image misalignment | Identify unreliable inspection regions |
-| Invalid dataset | Handle input errors appropriately |
-| Missing input files | Display an appropriate error |
+| Component presence assessment | Implemented |
+| Component absence assessment | Implemented |
+| Present component highlighting on real images | Confirmed |
+| Present component highlighting on CAD images | Confirmed |
+| Missing component highlighting on real images | Confirmed |
+| Component name identification | Confirmed |
+| Pixel identifier display | Confirmed |
+| Inspection result visualization | Confirmed |
 
-These are proposed validation scenarios.
-Their execution results require confirmation.
+### Problem Statement 2
 
-## 14. Accuracy and Performance Evaluation
+A high-level architecture has been documented for:
 
-The recorded sample provides component classification
-counts, not independently validated accuracy.
+- Component location verification.
+- Component orientation verification.
+- Dimensional verification.
+- Camera calibration.
+- Engineering tolerance evaluation.
+- Automated quality inspection decisions.
 
-Formal accuracy evaluation requires manually verified
-ground-truth labels.
+Problem Statement 2 is a proposed architecture.
 
-Recommended evaluation metrics include:
+Physical dimensional verification has not been
+implemented or experimentally validated.
+
+## 15. Accuracy and Performance Evaluation
+
+The current testing establishes successful application
+execution and component count consistency.
+
+The system assigned present or missing classifications
+to 40 out of 160 component evaluations.
+
+Classification coverage:
+
+40 / 160 x 100 = 25%
+
+Unverifiable rate:
+
+120 / 160 x 100 = 75%
+
+Classification coverage measures the proportion of
+evaluations receiving a present or missing decision.
+
+It does not measure whether those decisions are correct.
+
+Independent accuracy evaluation requires manually
+verified ground-truth component labels.
+
+Recommended future evaluation metrics include:
 
 - Accuracy
 - Precision
 - Recall
 - F1-score
 - Confusion matrix
-- Unverifiable component rate
+- Classification coverage
 - Inspection execution time
 
-No unsupported accuracy or performance claims
+No unsupported accuracy or execution time claims
 are made in this report.
 
-## 15. Current Testing Limitations
+## 16. Current Limitations
 
-- Limited recorded sample results.
-- Ground-truth labels have not been independently verified.
-- Lighting variations may affect inspection.
-- Small components may be difficult to classify.
-- Image alignment may influence inspection results.
-- Threshold calibration requires further evaluation.
+- The overall unverifiable rate is 75%.
+- Ground-truth classification accuracy is unverified.
+- Small components may be difficult to inspect.
+- Lighting variations may affect visual evidence.
+- Occlusion may reduce classification reliability.
+- CAD-to-image alignment may influence results.
+- Classification thresholds require further calibration.
 - Physical dimensional verification is not implemented.
+- Production-level reliability has not been established.
 
-## 16. Future Testing Improvements
+## 17. Recommended Future Improvements
 
-- Expand the manually labeled evaluation dataset.
-- Test multiple lighting conditions.
-- Evaluate different camera angles.
-- Measure component-level detection accuracy.
+- Improve automatic CAD-to-image registration.
+- Optimize component classification thresholds.
+- Improve small component detection.
+- Introduce deep learning-based segmentation.
+- Expand manually labeled evaluation datasets.
+- Evaluate different lighting and camera conditions.
+- Integrate camera calibration.
+- Implement component location verification.
+- Implement dimensional tolerance analysis.
 - Benchmark inspection execution time.
-- Improve classification thresholds.
-- Validate location and dimensional verification
-  after implementation.
 
-## 17. GitHub Repository Verification
-
-The project repository has been verified for
-source code availability and synchronization.
-
-Recorded Git status:
-
-On branch main
-
-Your branch is up to date with 'origin/main'.
-
-nothing to commit, working tree clean
+## 18. GitHub Repository Validation
 
 Repository:
 
 https://github.com/farukad965-prog/VisionInspect-AI
 
-## 18. Conclusion
+The following checks were confirmed:
 
-VisionInspect AI demonstrates a functional approach
-to CAD-assisted industrial visual inspection.
+- Source code availability.
+- README documentation availability.
+- Dashboard screenshot availability.
+- Project report availability.
+- Testing report availability.
+- Installation and user guide availability.
+- Public repository accessibility.
+- Permission to publicly share assignment data.
 
-The recorded sample inspection result satisfies
-component count consistency.
+## 19. Final Testing Summary
 
-Additional functional testing, ground-truth validation,
-and threshold calibration are required to establish
-reliable detection performance.
+| Evaluation Metric | Result |
+|---|---|
+| Inspection images tested | 5 |
+| Successful dataset executions | 5/5 |
+| Functional and readiness checks confirmed | 15/15 |
+| Total component evaluations | 160 |
+| Present classifications | 37 |
+| Missing classifications | 3 |
+| Unverifiable classifications | 120 |
+| Component count consistency | 100% |
+| Classification coverage | 25% |
+| Unverifiable rate | 75% |
+| Independent detection accuracy | Not established |
+| Dimensional verification | Proposed architecture |
 
-The proposed location and dimensional verification
-architecture remains a future implementation.
+## 20. Conclusion
+
+VisionInspect AI successfully demonstrates a functional
+CAD-assisted industrial visual inspection prototype.
+
+All five inspection images generated results and
+passed component count consistency validation.
+
+The confirmed functional checks demonstrate the
+availability of the intended dashboard, visualization,
+classification, and reporting capabilities.
+
+The high unverifiable rate highlights the need for
+further image registration improvements, threshold
+calibration, and ground-truth validation.
+
+The project also provides a proposed architecture
+for future component location, orientation, and
+dimensional verification.
+
+Further development and experimental validation are
+required before production or safety-critical use.
 
 ---
 
 VisionInspect AI | Version 1.0
 
-Software Testing and Validation Report
+Final Software Testing and Validation Report
+
+Developed for the VizExperts AI Developer Intern Assignment.
