@@ -1,0 +1,33 @@
+Component ID,Component Name,Edge Score,Change Score,Status
+1,side_cover,0.9929,0.0,PRESENT
+2,box,0.8595,0.0,PRESENT
+3,slanted_plate,0.4926,0.0003,UNVERIFIABLE
+4,small_washer_2,0.6018,0.0002,UNVERIFIABLE
+5,small_washer_1,0.6282,0.0,UNVERIFIABLE
+6,large_washer_5,0.5344,0.0,UNVERIFIABLE
+7,large_washer_4,0.6593,0.0128,PRESENT
+8,large_washer_3,0.6462,0.0,UNVERIFIABLE
+9,large_washer_2,0.7032,0.0,PRESENT
+10,large_washer_1,0.5169,0.0,UNVERIFIABLE
+11,M10_nuts_5,0.6388,0.0129,UNVERIFIABLE
+12,M10_nuts_4,0.6008,0.0,UNVERIFIABLE
+13,M10_nuts_3,0.6119,0.0,UNVERIFIABLE
+14,M10_nuts_2,0.0,0.0,UNVERIFIABLE
+15,M10_nuts_1,0.2234,0.0,UNVERIFIABLE
+16,M8_nuts_3,0.728,0.0011,PRESENT
+17,M8_nuts_6,0.5632,0.0,UNVERIFIABLE
+18,M8_nuts_5,0.7856,0.0,PRESENT
+19,M8_nuts_4,0.0,0.0,UNVERIFIABLE
+20,M8_nuts_1,0.7434,0.0119,PRESENT
+21,M8_nuts_2,0.6306,0.0,UNVERIFIABLE
+22,hex nut style 1 gradeab_iso-7_BRep_1.019,0.4327,0.0,UNVERIFIABLE
+23,hex nut style 1 gradeab_iso-7_BRep_1.020,0.6424,0.0,UNVERIFIABLE
+24,hex nut style 1 gradeab_iso-7_BRep_1.021,0.5102,0.0,UNVERIFIABLE
+25,hex nut style 1 gradeab_iso-7_BRep_1.017,0.6943,0.0897,UNVERIFIABLE
+26,hex nut style 1 gradeab_iso-7_BRep_1.018,0.6738,0.0,PRESENT
+27,hex nut style 1 gradeab_iso-7_BRep_1.003,0.5739,0.0,UNVERIFIABLE
+28,hex nut style 1 gradeab_iso-7_BRep_1.004,0.0,0.0,UNVERIFIABLE
+29,hex nut style 1 gradeab_iso-7_BRep_1.001,0.0,0.0,UNVERIFIABLE
+30,hex nut style 1 gradeab_iso-7_BRep_1.002,0.0,0.0,UNVERIFIABLE
+31,hex nut style 1 gradeab_iso-7_BRep_1.027,0.0,0.0,UNVERIFIABLE
+32,hex nut style 1 gradeab_iso-7_BRep_1.028,0.5972,0.0,UNVERIFIABLE
